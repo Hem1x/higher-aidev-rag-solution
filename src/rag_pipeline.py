@@ -147,7 +147,7 @@ def _build_index(root: Path):
 
 
 def _retrieve(question: str) -> list[_Chunk]:
-    root = Path(__file__).resolve().parent / DEFAULT_DOCS_DIR
+    root = Path(__file__).resolve().parents[1] / DEFAULT_DOCS_DIR
     chunks, index = _build_index(root)
 
     words = _tokens(question)
